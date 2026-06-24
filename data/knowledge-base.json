@@ -1,0 +1,32 @@
+{
+  "generatedAt": "seed",
+  "note": "Confluence-only deployment. Replace this file by running `npm run ingest` against your Confluence PDFs in ./pdfs. The seed entries below let the app run before ingestion.",
+  "documents": [
+    {
+      "title": "Confluence Cloud-to-Cloud Migration Discovery",
+      "product": "Confluence",
+      "qa": [
+        {
+          "question": "What is a Confluence Cloud-to-Cloud migration?",
+          "answer": "Moving spaces, pages, blogs, attachments, and permissions from one Atlassian Cloud Confluence site to another, commonly as part of instance consolidation or an organizational change."
+        },
+        {
+          "question": "Which Confluence content can be migrated?",
+          "answer": "Spaces and their pages, page history and versions, attachments, comments, page restrictions, and space permissions. Some macros, third-party app content, and personal spaces may need special handling or manual review."
+        },
+        {
+          "question": "How are page links and macros affected by migration?",
+          "answer": "Internal links should be remapped to the destination site; discovery should identify hard-coded URLs, third-party macros, and content referencing Jira issues so that links and application links are re-established post-migration."
+        },
+        {
+          "question": "What permissions considerations apply to Confluence migration?",
+          "answer": "Space permissions and page restrictions must be mapped to destination users and groups. Confirm whether the destination's user base and group structure match, and whether anonymous access settings need to be preserved."
+        },
+        {
+          "question": "What are common discovery questions before a Confluence migration?",
+          "answer": "How many spaces and pages exist? Which third-party macros and apps are used? Are there links to Jira or external systems? What is the user and group structure at the destination? What downtime is acceptable, and are there compliance or data-residency requirements?"
+        }
+      ]
+    }
+  ]
+}
